@@ -22,6 +22,7 @@ from .crewai_enterprise_tools.crewai_enterprise_tools import CrewaiEnterpriseToo
 from .crewai_platform_tools.crewai_platform_tools import CrewaiPlatformTools
 from .csv_search_tool.csv_search_tool import CSVSearchTool
 from .dalle_tool.dalle_tool import DallETool
+from .modelslab_tool.modelslab_tool import ModelsLabImageGenTool
 from .databricks_query_tool.databricks_query_tool import DatabricksQueryTool
 from .directory_read_tool.directory_read_tool import DirectoryReadTool
 from .directory_search_tool.directory_search_tool import DirectorySearchTool
